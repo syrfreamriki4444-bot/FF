@@ -6,8 +6,7 @@ app = Flask(__name__)
 CORS(app)
 
 # ضع مفتاحك الحقيقي هنا بدل النص الموجود
-API_KEY = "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"
-URL = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key={API_KEY}"
+API_KEY = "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"
 
 @app.route('/ask', methods=['POST'])
 def ask():
